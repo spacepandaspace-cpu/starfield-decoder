@@ -1,0 +1,61 @@
+# Secrets & Environment Variables (NEVER COMMIT)
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node & Build Outputs
+node_modules/
+starfield-v2/node_modules/
+starfield-v2/dist/
+starfield-v2/.vite/
+*.log
+*.tmp
+
+# Local Dev Cloud DB & Mailboxes
+starfield-v2/cloud-serverless/.local-data/
+*dev-mailbox*.json
+*cloud-db*.json
+
+# Legacy V0.x Historical Archives & Raw 3D Intermediate Bakes (Runtime 17 GLB/Env assets live in starfield-v2/public/assets/)
+Demo/
+原型/
+交接记录/
+星域解码_PRD_V1.0_应试导向整合版*.md
+星域解码_方案二_PRD.md
+美术设计/V2.0_M1_3D资产母版/batch1_refined/
+美术设计/V2.0_M1_3D资产母版/batch2_refined/
+美术设计/V2.0_M1_3D资产母版/batch3_chamber/
+美术设计/V2.0_M1_3D资产母版/batch4_macro/
+美术设计/V2.0_M1_3D资产母版/hunyuan3d_raw/
+美术设计/*_V0.*
+美术设计/*_V1.*
+美术设计/三段美术验证_V0.2/
+美术设计/双镜美术验证_V0.1/
+美术设计/四方向原画探索_V0.1/
+美术设计/原画设计交接_V1.0*/
+美术设计/碧蚀潮纹庭重制_V0.6/
+美术设计/V2.0_可落地3D视觉多方案选型/
+美术设计/scripts/
+美术设计/V2.0_硬核科幻原画与资产拆解_M1/plates/
+美术设计/README.md
+美术设计/ENV0*
+美术设计/PROPSET0*
+美术设计/STATE0*
+故事设计/*_V0.*
+故事设计/*_待验收.md
+故事设计/*_讨论稿.md
+故事设计/M1_M2_TTS配音成品_V1.0/preview.html
+*.blend
+*.blend1
+*.npy
+*.zip
+*.mp4

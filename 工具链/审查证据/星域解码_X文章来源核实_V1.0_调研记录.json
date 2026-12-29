@@ -1,0 +1,18 @@
+{
+  "document_name": "星域解码_X文章来源核实_V1.0_调研记录.json",
+  "document_version": "V1.0",
+  "document_status": "调研记录",
+  "retrieved_date": "2026-11-06",
+  "requested_post": "https://x.com/lxfater/status/2118173426980720665",
+  "article_url": "https://x.com/i/article/2117989658714079232",
+  "author_handle": "lxfater",
+  "title": "手把手教你 VibeCoding 出人生中的第一个 3D 游戏",
+  "created_at": "2026-11-05T02:47:53.000Z",
+  "modified_at": "2026-11-05T02:47:53.000Z",
+  "retrieval_route": "Public FxTwitter API; original X returned 403; no browser session used",
+  "api_endpoint": "https://api.fxtwitter.com/lxfater/status/2118173426980720665",
+  "raw_response_sha256": "76ca94d8300bb852b144534a438762e6cca796e020d81a3a10b82af57cc6e30b",
+  "text_blocks": 112,
+  "reading_scope": "All returned text blocks read; embedded images and videos not visually verified; no full article reproduced in project",
+  "installation_performed": false
+}

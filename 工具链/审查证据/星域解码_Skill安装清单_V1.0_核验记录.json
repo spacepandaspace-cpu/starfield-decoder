@@ -1,0 +1,51 @@
+{
+  "repo": "CloudAI-X/threejs-skills",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "date": "2026-11-06",
+  "scope": "global Codex static skill documents; no examples executed",
+  "records": [
+    {
+      "name": "threejs-fundamentals",
+      "path": "/Users/WeiZhaobo/.codex/skills/threejs-fundamentals",
+      "skill_sha256": "cb6a0db8f05bb7d8196cad0ca6ae245e2baec53da4675e1b94be4fa735ed8a09",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "status": "installed-verified"
+    },
+    {
+      "name": "threejs-interaction",
+      "path": "/Users/WeiZhaobo/.codex/skills/threejs-interaction",
+      "skill_sha256": "46f60f3235aa11f2b89320cc2fb5b0adc167f3e8f0c717ba60ad1b006b41621f",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "status": "installed-verified"
+    },
+    {
+      "name": "threejs-performance",
+      "path": "/Users/WeiZhaobo/.codex/skills/threejs-performance",
+      "skill_sha256": "dacbf6a43ed280bdfcda2ce9fcf7a3f0ae54c25ed264e62f6e9a0117d6534285",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "status": "installed-verified"
+    },
+    {
+      "name": "threejs-asset-pipeline",
+      "path": "/Users/WeiZhaobo/.codex/skills/threejs-asset-pipeline",
+      "skill_sha256": "25ca0a26ce01a1151c6757757569ef7bea56bc1af77b216c386c136060e5952d",
+      "files": [
+        "SKILL.md",
+        "LICENSE"
+      ],
+      "status": "installed-verified"
+    }
+  ],
+  "document_name": "星域解码_Skill安装清单_V1.0_核验记录.json",
+  "document_version": "V1.0",
+  "document_status": "核验记录"
+}

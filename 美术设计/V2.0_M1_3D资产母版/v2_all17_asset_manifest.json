@@ -1,0 +1,1576 @@
+{
+  "project": "星域解码 V2.0 (赫利俄斯光子阵列)",
+  "generated_at": "2026-12-15T20:38:53.273548",
+  "total_assets": 17,
+  "runtime_root": "Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/",
+  "batches": {
+    "batch1": {
+      "batch": "batch1_refined",
+      "generated": "2026-12-14",
+      "blender": "5.3.1",
+      "format": "GLB 2.0, WebP q85, Y-up, metres",
+      "assets": [
+        {
+          "file": "L3_hunyuan_mirror_turntable.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_mirror_turntable.glb",
+          "size_bytes": 1311096,
+          "size_mb": 1.25,
+          "sha256": "fcf5ad0ca810df4b2d81a1163b9b9215225cf4fd9fd13e98d28a1789f7f05b5e",
+          "triangles": 19493,
+          "bbox_min_m": [
+            -1.2267,
+            0.0004,
+            -0.9493
+          ],
+          "bbox_max_m": [
+            1.2273,
+            1.6806,
+            0.9455
+          ],
+          "size_m": [
+            2.454,
+            1.6802,
+            1.8948
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": {
+            "BASE_VERNIER": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "GEAR_PLANET_1": {
+              "translation": [
+                0.7973,
+                0.2138,
+                0.2084
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "GEAR_PLANET_2": {
+              "translation": [
+                0.7439,
+                0.2138,
+                0.4757
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "GEAR_SUN": {
+              "translation": [
+                0.1024,
+                0.2138,
+                0.0347
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_SURFACE": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "WAVEGUIDE_RING": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "MIRROR_PIVOT": {
+              "translation": [
+                0,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "OPTIC_SURFACE",
+                "WAVEGUIDE_RING"
+              ]
+            },
+            "RATCHET_PAWL": {
+              "translation": [
+                0.9176,
+                0.4277,
+                -0.1792
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "L3_hunyuan_mirror_turntable": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "BASE_VERNIER",
+                "GEAR_PLANET_1",
+                "GEAR_PLANET_2",
+                "GEAR_SUN",
+                "MIRROR_PIVOT",
+                "RATCHET_PAWL"
+              ]
+            }
+          },
+          "file_size_bytes": 1311096,
+          "file_size_mb": 1.25,
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "file": "L5_hunyuan_ari07_drone.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L5_hunyuan_ari07_drone.glb",
+          "size_bytes": 1024912,
+          "size_mb": 0.977,
+          "sha256": "288c58d1c45a7eb6cd8c8fe9bfecc480a33ef723ebe9b86c62db56925dbd5209",
+          "triangles": 11486,
+          "bbox_min_m": [
+            -0.2494,
+            -0.1964,
+            -0.2133
+          ],
+          "bbox_max_m": [
+            0.2493,
+            0.1963,
+            0.2137
+          ],
+          "size_m": [
+            0.4987,
+            0.3927,
+            0.427
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L5_hunyuan_ari07_drone",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "ARI07_SHELL",
+                  "type": "mesh",
+                  "tris": 11000
+                },
+                {
+                  "name": "OPTIC_SURFACE",
+                  "type": "mesh",
+                  "tris": 486
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "L3_hunyuan_prism_60.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_prism_60.glb",
+          "size_bytes": 975212,
+          "size_mb": 0.93,
+          "sha256": "96b996e6f9544cab1728f511aa6256c702be5d787902f102e493530616d9debf",
+          "triangles": 11999,
+          "bbox_min_m": [
+            -0.5012,
+            -0.0005,
+            -0.511
+          ],
+          "bbox_max_m": [
+            0.5525,
+            1.4502,
+            0.5086
+          ],
+          "size_m": [
+            1.0537,
+            1.4507,
+            1.0196
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": {
+            "BASE_VERNIER": {
+              "translation": [
+                0,
+                0.0005,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_PRISM_GLASS": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_SURFACE": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "WAVEGUIDE_RING": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "PRISM_PIVOT": {
+              "translation": [
+                0,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "OPTIC_PRISM_GLASS",
+                "OPTIC_SURFACE",
+                "WAVEGUIDE_RING"
+              ]
+            },
+            "L3_hunyuan_prism_60": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "BASE_VERNIER",
+                "PRISM_PIVOT"
+              ]
+            }
+          },
+          "file_size_bytes": 975212,
+          "file_size_mb": 0.93,
+          "nodes": [
+            "BASE_VERNIER",
+            "OPTIC_PRISM_GLASS",
+            "OPTIC_SURFACE",
+            "WAVEGUIDE_RING",
+            "PRISM_PIVOT",
+            "L3_hunyuan_prism_60"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sideLen_m": 0.68,
+          "height_y_m": 0.68,
+          "initial_apex_dir": "+Z"
+        },
+        {
+          "file": "L3_hunyuan_hazard_overload.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_hazard_overload.glb",
+          "size_bytes": 673840,
+          "size_mb": 0.643,
+          "sha256": "4567f6ccbdfb3e67235f85969bca5491230a3e144ba674a0d109a44a62d957a2",
+          "triangles": 11999,
+          "bbox_min_m": [
+            -0.3362,
+            0.0003,
+            -0.3628
+          ],
+          "bbox_max_m": [
+            0.336,
+            1.5199,
+            0.3629
+          ],
+          "size_m": [
+            0.6722,
+            1.5196,
+            0.7257
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L3_hunyuan_hazard_overload",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "HAZARD_OVERLOAD",
+                  "type": "mesh",
+                  "tris": 11999
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "L3_hunyuan_airlock_stargate.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_airlock_stargate.glb",
+          "size_bytes": 1548932,
+          "size_mb": 1.477,
+          "sha256": "cbc529d4c6cb901e9fef46658f5f16a9a70f4ab3ebf33a4990e0271209d5dd91",
+          "triangles": 19496,
+          "bbox_min_m": [
+            -1.5141,
+            -0.0027,
+            -0.578
+          ],
+          "bbox_max_m": [
+            1.5132,
+            3.449,
+            0.5766
+          ],
+          "size_m": [
+            3.0273,
+            3.4517,
+            1.1546
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L3_hunyuan_airlock_stargate",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "GATE_FRAME",
+                  "type": "mesh",
+                  "tris": 15898
+                },
+                {
+                  "name": "GEAR_PLANET_1",
+                  "type": "mesh",
+                  "tris": 1800,
+                  "translation": [
+                    0.2689,
+                    3.1633,
+                    0.2154
+                  ]
+                },
+                {
+                  "name": "GEAR_SUN",
+                  "type": "mesh",
+                  "tris": 1798,
+                  "translation": [
+                    -0.2782,
+                    3.1753,
+                    0.2154
+                  ]
+                },
+                {
+                  "name": "RECEPTOR_B",
+                  "type": "empty",
+                  "translation": [
+                    -0.0002,
+                    0.9867,
+                    0.5576
+                  ]
+                },
+                {
+                  "name": "RECEPTOR_G",
+                  "type": "empty",
+                  "translation": [
+                    -0.0002,
+                    1.5009,
+                    0.5576
+                  ]
+                },
+                {
+                  "name": "RECEPTOR_R",
+                  "type": "empty",
+                  "translation": [
+                    -0.0002,
+                    2.0092,
+                    0.5576
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "L5_hunyuan_datacore_blackbox.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L5_hunyuan_datacore_blackbox.glb",
+          "size_bytes": 1060608,
+          "size_mb": 1.011,
+          "sha256": "6f91257a5da322c970eb101dac5a520955f8ca7ca40d657f7b3e572c3cdafdc0",
+          "triangles": 13000,
+          "bbox_min_m": [
+            -0.5729,
+            -0.0001,
+            -0.4775
+          ],
+          "bbox_max_m": [
+            0.5731,
+            0.8501,
+            0.4785
+          ],
+          "size_m": [
+            1.146,
+            0.8502,
+            0.956
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L5_hunyuan_datacore_blackbox",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "DATACORE_BLACKBOX",
+                  "type": "mesh",
+                  "tris": 13000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "batch2": {
+      "batch": "batch2_refined",
+      "generated": "2026-12-14",
+      "blender": "5.3.1",
+      "format": "GLB 2.0, WebP q85, Y-up, metres",
+      "assets": [
+        {
+          "file": "L3_hunyuan_pinhole_rig.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_pinhole_rig.glb",
+          "size_bytes": 1137572,
+          "size_mb": 1.085,
+          "sha256": "19d7453fc23b51ada2aad00095ff389afbbce515fd5043cd032067deec24dadd",
+          "triangles": 14999,
+          "bbox_min_m": [
+            -1.4206,
+            -0.0005,
+            -0.5849
+          ],
+          "bbox_max_m": [
+            1.4206,
+            1.6487,
+            0.5855
+          ],
+          "size_m": [
+            2.8412,
+            1.6493,
+            1.1704
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "optic_surface_gltf_normal": null,
+          "node_tree": {
+            "APERTURE_WHEEL": {
+              "translation": [
+                -1.1093,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "IMAGING_SCREEN": {
+              "translation": [
+                1.3,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "LIGHT_TARGET_L": {
+              "translation": [
+                -1.3,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "RAIL_BASE": {
+              "translation": [
+                0,
+                0.0007,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "L3_hunyuan_pinhole_rig": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "APERTURE_WHEEL",
+                "IMAGING_SCREEN",
+                "LIGHT_TARGET_L",
+                "RAIL_BASE"
+              ]
+            }
+          },
+          "file_size_bytes": 1137572,
+          "file_size_mb": 1.085,
+          "nodes": [
+            "APERTURE_WHEEL",
+            "IMAGING_SCREEN",
+            "LIGHT_TARGET_L",
+            "RAIL_BASE",
+            "L3_hunyuan_pinhole_rig"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_axis_local": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "target_x_m": -1.3,
+          "screen_x_m": 1.3
+        },
+        {
+          "file": "L3_hunyuan_mirror_wall_04.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_mirror_wall_04.glb",
+          "size_bytes": 1220156,
+          "size_mb": 1.164,
+          "sha256": "1fd9934289dddc0064ad005d0e6641f7ca66ed89537624373e4cba0e28e63766",
+          "triangles": 15500,
+          "bbox_min_m": [
+            -2.4001,
+            -0.0011,
+            -0.3599
+          ],
+          "bbox_max_m": [
+            2.4003,
+            2.8998,
+            1.0168
+          ],
+          "size_m": [
+            4.8003,
+            2.9009,
+            1.3767
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "optic_surface_gltf_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "node_tree": {
+            "OPTIC_MIRROR_PLANE": {
+              "translation": [
+                0,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "WALL_FRAME": {
+              "translation": [
+                0,
+                0.0011,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "L3_hunyuan_mirror_wall_04": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "OPTIC_MIRROR_PLANE",
+                "WALL_FRAME"
+              ]
+            }
+          },
+          "file_size_bytes": 1220156,
+          "file_size_mb": 1.164,
+          "nodes": [
+            "OPTIC_MIRROR_PLANE",
+            "WALL_FRAME",
+            "L3_hunyuan_mirror_wall_04"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mirror_width_m": 4.1,
+          "mirror_height_m": 2.0
+        },
+        {
+          "file": "L3_hunyuan_splitter_50.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_splitter_50.glb",
+          "size_bytes": 938080,
+          "size_mb": 0.895,
+          "sha256": "66f9d79ccc6fbdfd2d7e5989ba32f13e29495eca5d767600248fbb139929ff79",
+          "triangles": 14562,
+          "bbox_min_m": [
+            -0.6455,
+            0.0,
+            -0.6463
+          ],
+          "bbox_max_m": [
+            0.6455,
+            1.4498,
+            0.6464
+          ],
+          "size_m": [
+            1.291,
+            1.4498,
+            1.2927
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "optic_surface_gltf_normal": [
+            0.7071,
+            0.0,
+            0.7071
+          ],
+          "node_tree": {
+            "BASE_VERNIER": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_SPLITTER_GLASS": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "WAVEGUIDE_RING": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "SPLITTER_PIVOT": {
+              "translation": [
+                0,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "OPTIC_SPLITTER_GLASS",
+                "WAVEGUIDE_RING"
+              ]
+            },
+            "L3_hunyuan_splitter_50": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "BASE_VERNIER",
+                "SPLITTER_PIVOT"
+              ]
+            }
+          },
+          "file_size_bytes": 938080,
+          "file_size_mb": 0.895,
+          "nodes": [
+            "BASE_VERNIER",
+            "OPTIC_SPLITTER_GLASS",
+            "WAVEGUIDE_RING",
+            "SPLITTER_PIVOT",
+            "L3_hunyuan_splitter_50"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "halfWidth": 0.36,
+          "height_m": 0.72
+        },
+        {
+          "file": "L3_hunyuan_refract_tank.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_refract_tank.glb",
+          "size_bytes": 911396,
+          "size_mb": 0.869,
+          "sha256": "bd748e29b335bd7b6e50eda528eb843d5df79e1fe856ca6be7e8f720d2df7f8b",
+          "triangles": 14319,
+          "bbox_min_m": [
+            -1.3001,
+            0.0,
+            -0.4602
+          ],
+          "bbox_max_m": [
+            1.31,
+            1.4498,
+            0.4596
+          ],
+          "size_m": [
+            2.6101,
+            1.4498,
+            0.9198
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "optic_surface_gltf_normal": null,
+          "node_tree": {
+            "LIQUID_VOLUME": {
+              "translation": [
+                0,
+                1.35,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "QUARTZ_BRIDGE_CORE": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "TANK_FRAME": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "L3_hunyuan_refract_tank": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "LIQUID_VOLUME",
+                "QUARTZ_BRIDGE_CORE",
+                "TANK_FRAME"
+              ]
+            }
+          },
+          "file_size_bytes": 911396,
+          "file_size_mb": 0.869,
+          "nodes": [
+            "LIQUID_VOLUME",
+            "QUARTZ_BRIDGE_CORE",
+            "TANK_FRAME",
+            "L3_hunyuan_refract_tank"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "width_x_m": 0.8,
+          "depth_z_m": 0.56,
+          "height_y_m": 0.64
+        },
+        {
+          "file": "L3_hunyuan_lens_assembly.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L3_hunyuan_lens_assembly.glb",
+          "size_bytes": 828920,
+          "size_mb": 0.791,
+          "sha256": "a2c6a0d4cef1c173cc2a894bdd749e75a185dbc094cff91a5c1056d63b833e37",
+          "triangles": 17207,
+          "bbox_min_m": [
+            -0.5815,
+            0.0001,
+            -0.9635
+          ],
+          "bbox_max_m": [
+            0.5814,
+            1.6499,
+            0.9636
+          ],
+          "size_m": [
+            1.163,
+            1.6498,
+            1.9271
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "optic_surface_gltf_normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "node_tree": {
+            "LENS_CARRIAGE_CONCAVE_Frame": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_LENS_CONCAVE": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "LENS_CARRIAGE_CONCAVE": {
+              "translation": [
+                0,
+                1.35,
+                -0.32
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "LENS_CARRIAGE_CONCAVE_Frame",
+                "OPTIC_LENS_CONCAVE"
+              ]
+            },
+            "LENS_CARRIAGE_CONVEX_Frame": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "OPTIC_LENS_CONVEX": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "LENS_CARRIAGE_CONVEX": {
+              "translation": [
+                0,
+                1.35,
+                0.52
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "LENS_CARRIAGE_CONVEX_Frame",
+                "OPTIC_LENS_CONVEX"
+              ]
+            },
+            "OPTICAL_RAIL_BASE": {
+              "translation": [
+                0,
+                -0.0002,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "PULSE_LEVER_HANDLE": {
+              "translation": [
+                -0.0017,
+                0.7012,
+                -0.9125
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": []
+            },
+            "L3_hunyuan_lens_assembly": {
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "children": [
+                "LENS_CARRIAGE_CONCAVE",
+                "LENS_CARRIAGE_CONVEX",
+                "OPTICAL_RAIL_BASE",
+                "PULSE_LEVER_HANDLE"
+              ]
+            }
+          },
+          "file_size_bytes": 828920,
+          "file_size_mb": 0.791,
+          "nodes": [
+            "LENS_CARRIAGE_CONCAVE_Frame",
+            "OPTIC_LENS_CONCAVE",
+            "LENS_CARRIAGE_CONCAVE",
+            "LENS_CARRIAGE_CONVEX_Frame",
+            "OPTIC_LENS_CONVEX",
+            "LENS_CARRIAGE_CONVEX",
+            "OPTICAL_RAIL_BASE",
+            "PULSE_LEVER_HANDLE",
+            "L3_hunyuan_lens_assembly"
+          ],
+          "optic_center_y_m": 1.35,
+          "optic_world_center_m": [
+            0.0,
+            1.35,
+            0.0
+          ],
+          "optic_normal_local": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "convex_z_m": 0.52,
+          "concave_z_m": -0.32,
+          "lens_radius_m": 0.3
+        }
+      ]
+    },
+    "batch3": {
+      "batch": "batch3_chamber",
+      "generated": "2026-12-15",
+      "blender": "5.3.1 (Cycles Metal GPU Offline Lightmap Bake @ 144 samples + Edge-Preserving Denoise)",
+      "assets": [
+        {
+          "file": "L2_chamber_vintage_stone.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L2_chamber_vintage_stone.glb",
+          "size_bytes": 2220736,
+          "size_mb": 2.118,
+          "sha256": "824a7995c0550cdaa2d350d8af7ec5fd00d7afdbbd3f2bd49b09011dfaf0cda4",
+          "triangles": 26098,
+          "bbox_min_m": [
+            -8.3697,
+            -1.38,
+            -2.2698
+          ],
+          "bbox_max_m": [
+            8.3698,
+            7.5,
+            14.3697
+          ],
+          "size_m": [
+            16.7395,
+            8.88,
+            16.6395
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "has_texcoord_1_uv2": true,
+          "material_redline_verified": {
+            "MAT_VINTAGE_DARK_STONE": {
+              "metallic_range": [
+                0.03,
+                0.03
+              ],
+              "roughness_range": [
+                0.81,
+                0.898
+              ]
+            },
+            "MAT_AGED_BRONZE": {
+              "metallic_range": [
+                0.58,
+                0.67
+              ],
+              "roughness_range": [
+                0.58,
+                0.69
+              ]
+            }
+          },
+          "node_tree": [
+            {
+              "name": "L2_chamber_vintage_stone",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "CONDUIT_FLOOR_ARMORED",
+                  "type": "mesh",
+                  "tris": 1796,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.0139,
+                      0.019
+                    ],
+                    "max": [
+                      0.9962,
+                      0.9963
+                    ]
+                  }
+                },
+                {
+                  "name": "FLOOR_STONE_RAILS",
+                  "type": "mesh",
+                  "tris": 6832,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.0037,
+                      0.0349
+                    ],
+                    "max": [
+                      0.981,
+                      0.9963
+                    ]
+                  }
+                },
+                {
+                  "name": "RAILING_AGED_BRONZE",
+                  "type": "mesh",
+                  "tris": 4076,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.0037,
+                      0.0037
+                    ],
+                    "max": [
+                      0.9963,
+                      0.9963
+                    ]
+                  }
+                },
+                {
+                  "name": "SKYLIGHT_BLADES",
+                  "type": "mesh",
+                  "tris": 1044,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.137,
+                      0.0189
+                    ],
+                    "max": [
+                      0.9646,
+                      0.9963
+                    ]
+                  },
+                  "translation": [
+                    -3.2,
+                    7.15,
+                    5.8
+                  ]
+                },
+                {
+                  "name": "SKYLIGHT_LOUVER_RING",
+                  "type": "mesh",
+                  "tris": 2256,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.0037,
+                      0.0113
+                    ],
+                    "max": [
+                      0.9961,
+                      0.9963
+                    ]
+                  }
+                },
+                {
+                  "name": "WALL_CORRUGATED_STONE",
+                  "type": "mesh",
+                  "tris": 10094,
+                  "attributes": [
+                    "NORMAL",
+                    "POSITION",
+                    "TEXCOORD_0",
+                    "TEXCOORD_1"
+                  ],
+                  "uv2_bounds": {
+                    "min": [
+                      0.0037,
+                      0.0037
+                    ],
+                    "max": [
+                      0.9963,
+                      0.9963
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "env/lightmap_chamber_2k.webp",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/env/lightmap_chamber_2k.webp",
+          "resolution": [
+            2048,
+            2048
+          ],
+          "format": "WebP q88 (sRGB, UV2 / TEXCOORD_1)",
+          "cycles_samples": 144,
+          "size_bytes": 426612,
+          "size_mb": 0.407,
+          "sha256": "de0c6df91c663aaf70def548d762d9d6a3168da2b5ec493ca5b96a0085cc7d9c"
+        },
+        {
+          "file": "env/dark_lab_studio_1k.hdr",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/env/dark_lab_studio_1k.hdr",
+          "resolution": [
+            1024,
+            512
+          ],
+          "format": "Radiance RGBE HDR",
+          "size_bytes": 1615248,
+          "size_mb": 1.54,
+          "sha256": "e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45",
+          "source_platform": "Poly Haven (https://polyhaven.com)",
+          "polyhaven_asset_id": "studio_small_09",
+          "asset_page": "https://polyhaven.com/a/studio_small_09",
+          "authors": {
+            "Sergej Majboroda": "All"
+          },
+          "license": "CC0 1.0 Universal (Public Domain Dedication)"
+        }
+      ]
+    },
+    "batch4": {
+      "batch": "batch4_macro",
+      "generated": "2026-12-15",
+      "blender": "5.3.1",
+      "format": "GLB 2.0 (WebP q85, Y-up, metres) + Equirectangular 2K Skybox (WebP q88)",
+      "assets": [
+        {
+          "file": "L1_hunyuan_iss_morning_star.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L1_hunyuan_iss_morning_star.glb",
+          "size_bytes": 1352804,
+          "size_mb": 1.29,
+          "sha256": "3c97a243d6abde5e9690c1b85d540f293ea4483c1faf918f9d206f422d7bd7d0",
+          "triangles": 14560,
+          "bbox_min_m": [
+            -4.59,
+            -4.51,
+            -7.805
+          ],
+          "bbox_max_m": [
+            4.51,
+            4.51,
+            8.0007
+          ],
+          "size_m": [
+            9.1,
+            9.02,
+            15.8057
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L1_hunyuan_iss_morning_star",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "GRAVITY_RING",
+                  "type": "mesh",
+                  "tris": 1360,
+                  "translation": [
+                    0,
+                    0,
+                    -1.8345
+                  ]
+                },
+                {
+                  "name": "HULL_MAIN",
+                  "type": "mesh",
+                  "tris": 13200
+                },
+                {
+                  "name": "THRUSTER_MAIN",
+                  "type": "empty",
+                  "translation": [
+                    0,
+                    0,
+                    -7.8
+                  ]
+                }
+              ]
+            }
+          ],
+          "hunyuan3d_job_id": "1524104516147888128"
+        },
+        {
+          "file": "L1_helios_fusion_tower.glb",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/L1_helios_fusion_tower.glb",
+          "size_bytes": 1376184,
+          "size_mb": 1.312,
+          "sha256": "76915b32a9703028e28c77f9b5698a956501955093fab6333e5f62d11e2fdbe2",
+          "triangles": 21498,
+          "bbox_min_m": [
+            -23.0268,
+            -4.37,
+            -23.0649
+          ],
+          "bbox_max_m": [
+            23.0268,
+            16.2016,
+            23.067
+          ],
+          "size_m": [
+            46.0536,
+            20.5716,
+            46.1319
+          ],
+          "image_mime": [
+            "image/webp"
+          ],
+          "node_tree": [
+            {
+              "name": "L1_helios_fusion_tower",
+              "type": "empty",
+              "children": [
+                {
+                  "name": "DECK_MAGLEV_RING",
+                  "type": "mesh",
+                  "tris": 9822
+                },
+                {
+                  "name": "FUSION_CORE_RING",
+                  "type": "mesh",
+                  "tris": 3030,
+                  "translation": [
+                    0,
+                    7.85,
+                    0
+                  ]
+                },
+                {
+                  "name": "TOWER_STRUCTURE",
+                  "type": "mesh",
+                  "tris": 8646
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "file": "env/stratosphere_cloudsea_2k.webp",
+          "path": "/Users/WeiZhaobo/Desktop/物理游戏/Starfield-RD-Handoff-20261206/Demo/星域解码Demo_V2.0_赫利俄斯全章与开篇/assets-v2/env/stratosphere_cloudsea_2k.webp",
+          "resolution": [
+            2048,
+            1024
+          ],
+          "projection": "Equirectangular 360x180 (3D spherical unit-vector seamless synthesis)",
+          "format": "WebP q88",
+          "size_bytes": 83296,
+          "size_mb": 0.079,
+          "sha256": "938773bae29d62e2f423cdccbc7bedd5c2587dac673569cb5605aa58834438cf"
+        }
+      ]
+    }
+  }
+}
